@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner_%20projeto.jpg" alt="Banner do Projeto" width="100%" />
+  <img src="padroes-de-projeto-java-animado.gif" alt="Banner do Projeto" width="100%" />
 </p>
 
 <p align="center">
