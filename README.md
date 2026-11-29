@@ -1,23 +1,14 @@
 <p align="center">
-  <img src="padroes-de-projeto-java-animado.gif" alt="Banner do Projeto" width="100%" />
+  <img src="design-patterns-java-gof-spring-banner..gif" alt="Design Patterns com Java — GoF ao Spring Boot" title="Design Patterns com Java — GoF ao Spring Boot" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 17+" />
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/Design_Patterns-GoF-2563eb?style=for-the-badge" alt="Design Patterns GoF" />
-  <img src="https://img.shields.io/badge/Replit-Homologado-green?style=for-the-badge&logo=replit&logoColor=white" alt="Replit Homologado" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/DIO-Bootcamp-red?style=for-the-badge" alt="DIO Bootcamp" />
+  <img src="https://img.shields.io/badge/API_REST-Spring-00875A?style=for-the-badge" alt="API REST" />
+  <img src="https://img.shields.io/badge/DIO-Bootcamp-E11D48?style=for-the-badge" alt="DIO Bootcamp" />
 </p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/XP-20282%2F22551-success?style=for-the-badge" alt="XP" />
-  <img src="https://img.shields.io/badge/N%C3%ADvel-16-blueviolet?style=for-the-badge" alt="Nível" />
-  <img src="https://img.shields.io/badge/Etapa-5%2F5-brightgreen?style=for-the-badge" alt="Etapa" />
-</p>
-
-<br />
 
 # Design Patterns com Java: Dos Clássicos (GoF) ao Spring Framework
 
